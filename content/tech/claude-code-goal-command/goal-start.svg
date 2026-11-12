@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="546" viewBox="0 0 928 546" role="img" aria-label="Terminal screenshot goal-start">
+<title>Terminal screenshot goal-start</title>
+<rect width="928" height="546" rx="6" fill="#232627"/>
+<rect x="32" y="12" width="54" height="18" fill="#000000"/>
+<rect x="32" y="30" width="45" height="18" fill="#000000"/>
+<g font-family="'DejaVu Sans Mono', 'Menlo', 'Consolas', monospace" font-size="15" white-space="pre">
+<text x="14" y="25" fill="#d77757" textLength="18" lengthAdjust="spacing" xml:space="preserve"> ▐</text>
+<text x="32" y="25" fill="#d77757" textLength="54" lengthAdjust="spacing" xml:space="preserve">▛███▛█</text>
+<text x="113" y="25" fill="#3daee9" font-weight="bold" textLength="99" lengthAdjust="spacing" xml:space="preserve">Claude Code</text>
+<text x="221" y="25" fill="#999999" textLength="72" lengthAdjust="spacing" xml:space="preserve">v2.1.309</text>
+<text x="14" y="43" fill="#d77757" textLength="18" lengthAdjust="spacing" xml:space="preserve">▝▜</text>
+<text x="32" y="43" fill="#d77757" textLength="45" lengthAdjust="spacing" xml:space="preserve">█████</text>
+<text x="77" y="43" fill="#d77757" textLength="18" lengthAdjust="spacing" xml:space="preserve">█▀</text>
+<text x="113" y="43" fill="#999999" textLength="342" lengthAdjust="spacing" xml:space="preserve">Haiku 5.5 with low effort · Claude Pro</text>
+<text x="14" y="61" fill="#d77757" textLength="81" lengthAdjust="spacing" xml:space="preserve"> ▝▝   ▝▝ </text>
+<text x="113" y="61" fill="#999999" textLength="270" lengthAdjust="spacing" xml:space="preserve">~/Downloads/user-test/run-3 · </text>
+<text x="383" y="61" fill="#4eba65" textLength="27" lengthAdjust="spacing" xml:space="preserve">/rc</text>
+<text x="14" y="313" fill="#888888" textLength="900" lengthAdjust="spacing" xml:space="preserve">────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="14" y="331" fill="#fcfcfc" textLength="18" lengthAdjust="spacing" xml:space="preserve">❯ </text>
+<text x="32" y="331" fill="#b1b9f9" textLength="45" lengthAdjust="spacing" xml:space="preserve">/goal</text>
+<text x="77" y="331" fill="#fcfcfc" textLength="792" lengthAdjust="spacing" xml:space="preserve"> You are the test participant described in run.md in your current directory. Read run.md</text>
+<text x="14" y="349" fill="#fcfcfc" textLength="846" lengthAdjust="spacing" xml:space="preserve">  completely and follow it exactly: you play a non-technical employee of a regional government</text>
+<text x="14" y="367" fill="#fcfcfc" textLength="873" lengthAdjust="spacing" xml:space="preserve">  office, you work only in the browser at http://localhost:5174, you do not look for source code,</text>
+<text x="14" y="385" fill="#fcfcfc" textLength="819" lengthAdjust="spacing" xml:space="preserve">  documentation or the API, and the only file you may change is run.md. Work through the 15</text>
+<text x="14" y="403" fill="#fcfcfc" textLength="837" lengthAdjust="spacing" xml:space="preserve">  scenarios one iteration at a time, easiest first, and write each iteration into run.md (log</text>
+<text x="14" y="421" fill="#fcfcfc" textLength="846" lengthAdjust="spacing" xml:space="preserve">  block and scoreboard row) before you start the next one. Use your iterations for more than a</text>
+<text x="14" y="439" fill="#fcfcfc" textLength="864" lengthAdjust="spacing" xml:space="preserve">  first pass: go back to scenarios you doubt, or that you now know a better way to do, as run.md</text>
+<text x="14" y="457" fill="#fcfcfc" textLength="864" lengthAdjust="spacing" xml:space="preserve">  describes. You are finished only when your final message contains the scoreboard table, copied</text>
+<text x="14" y="475" fill="#fcfcfc" textLength="828" lengthAdjust="spacing" xml:space="preserve">  from a fresh Read of run.md, in which every scenario is Done, or is Partial / Gave up with</text>
+<text x="14" y="493" fill="#fcfcfc" textLength="846" lengthAdjust="spacing" xml:space="preserve">  "Iterations used" of at least 2, and the Final report section of run.md is filled in. Do not</text>
+<text x="14" y="511" fill="#888888" textLength="900" lengthAdjust="spacing" xml:space="preserve">────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="32" y="529" fill="#ffc107" textLength="135" lengthAdjust="spacing" xml:space="preserve">⏵⏵ auto mode on</text>
+<text x="167" y="529" fill="#999999" textLength="189" lengthAdjust="spacing" xml:space="preserve"> (shift+tab to cycle)</text>
+</g>
+</svg>

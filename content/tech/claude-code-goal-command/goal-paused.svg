@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="919" height="618" viewBox="0 0 919 618" role="img" aria-label="Terminal screenshot goal-paused">
+<title>Terminal screenshot goal-paused</title>
+<rect width="919" height="618" rx="6" fill="#232627"/>
+
+<g font-family="'DejaVu Sans Mono', 'Menlo', 'Consolas', monospace" font-size="15" white-space="pre">
+<text x="14" y="25" fill="#999999" textLength="270" lengthAdjust="spacing" xml:space="preserve">◯ Goal not yet met… continuing</text>
+<text x="14" y="61" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="23" y="61" fill="#fcfcfc" textLength="657" lengthAdjust="spacing" xml:space="preserve"> I'm stopping at the 120-turn limit, and the goal's condition is not met.</text>
+<text x="14" y="97" fill="#fcfcfc" textLength="315" lengthAdjust="spacing" xml:space="preserve">  Where the run stands, per run.md:</text>
+<text x="14" y="115" fill="#fcfcfc" textLength="234" lengthAdjust="spacing" xml:space="preserve">  - Done (8): E1–E5, M1–M3</text>
+<text x="14" y="133" fill="#fcfcfc" textLength="306" lengthAdjust="spacing" xml:space="preserve">  - Partial (1): M4, one iteration</text>
+<text x="14" y="151" fill="#fcfcfc" textLength="270" lengthAdjust="spacing" xml:space="preserve">  - Not started (6): M5, H1–H5</text>
+<text x="14" y="187" fill="#fcfcfc" textLength="891" lengthAdjust="spacing" xml:space="preserve">  Remaining: a second M4 iteration to check the zero-branch providers, then M5 and H1–H5. The stray</text>
+<text x="32" y="205" fill="#b1b9f9" textLength="117" lengthAdjust="spacing" xml:space="preserve">e2_result.png</text>
+<text x="149" y="205" fill="#fcfcfc" textLength="459" lengthAdjust="spacing" xml:space="preserve"> in the working folder also needs deleting by hand.</text>
+<text x="14" y="241" fill="#999999" textLength="270" lengthAdjust="spacing" xml:space="preserve">◯ Goal not yet met… continuing</text>
+<text x="14" y="277" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="23" y="277" fill="#fcfcfc" textLength="846" lengthAdjust="spacing" xml:space="preserve"> I'm not continuing. The goal allows a stop at 120 turns with a report, and I've already given</text>
+<text x="14" y="295" fill="#fcfcfc" textLength="864" lengthAdjust="spacing" xml:space="preserve">  that report. The run is incomplete: M4 is Partial with one iteration, and M5 and H1–H5 are not</text>
+<text x="14" y="313" fill="#fcfcfc" textLength="639" lengthAdjust="spacing" xml:space="preserve">  started. Resuming would need a higher turn limit from you. The stray </text>
+<text x="653" y="313" fill="#b1b9f9" textLength="117" lengthAdjust="spacing" xml:space="preserve">e2_result.png</text>
+<text x="770" y="313" fill="#fcfcfc" textLength="135" lengthAdjust="spacing" xml:space="preserve"> in the working</text>
+<text x="14" y="331" fill="#fcfcfc" textLength="387" lengthAdjust="spacing" xml:space="preserve">  folder also still needs deleting by hand.</text>
+<text x="14" y="367" fill="#999999" textLength="270" lengthAdjust="spacing" xml:space="preserve">◯ Goal not yet met… continuing</text>
+<text x="14" y="403" fill="#ffc107" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="32" y="403" fill="#ffc107" textLength="801" lengthAdjust="spacing" xml:space="preserve">A hook blocked the turn from ending 9 consecutive times — overriding and ending turn. For</text>
+<text x="32" y="421" fill="#ffc107" textLength="765" lengthAdjust="spacing" xml:space="preserve">Stop/SubagentStop hooks, check stop_hook_active in the input and return success while</text>
+<text x="32" y="439" fill="#ffc107" textLength="603" lengthAdjust="spacing" xml:space="preserve">it's true. Set CLAUDE_CODE_STOP_HOOK_BLOCK_CAP to raise this limit.</text>
+<text x="14" y="475" fill="#999999" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="32" y="475" fill="#999999" textLength="774" lengthAdjust="spacing" xml:space="preserve">Goal paused · goal checks kept finding it unmet this turn · send a message to continue</text>
+<text x="14" y="511" fill="#999999" textLength="9" lengthAdjust="spacing" xml:space="preserve">✻</text>
+<text x="32" y="511" fill="#999999" textLength="261" lengthAdjust="spacing" xml:space="preserve">Brewed for 7m 8s · done 17:17</text>
+<text x="716" y="529" fill="#aab2f0" textLength="171" lengthAdjust="spacing" xml:space="preserve">◎ /goal active (8m)</text>
+<text x="14" y="547" fill="#888888" textLength="891" lengthAdjust="spacing" xml:space="preserve">───────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="14" y="565" fill="#fcfcfc" textLength="9" lengthAdjust="spacing" xml:space="preserve">❯</text>
+<text x="14" y="583" fill="#888888" textLength="891" lengthAdjust="spacing" xml:space="preserve">───────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="32" y="601" fill="#ffc107" textLength="135" lengthAdjust="spacing" xml:space="preserve">⏵⏵ auto mode on</text>
+<text x="167" y="601" fill="#999999" textLength="189" lengthAdjust="spacing" xml:space="preserve"> (shift+tab to cycle)</text>
+</g>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="919" height="636" viewBox="0 0 919 636" role="img" aria-label="Terminal screenshot goal-set">
+<title>Terminal screenshot goal-set</title>
+<rect width="919" height="636" rx="6" fill="#232627"/>
+<rect x="338" y="516" width="252" height="18" fill="#373737"/>
+<g font-family="'DejaVu Sans Mono', 'Menlo', 'Consolas', monospace" font-size="15" white-space="pre">
+<text x="14" y="25" fill="#999999" textLength="45" lengthAdjust="spacing" xml:space="preserve">  ⎿  </text>
+<text x="59" y="25" fill="#fcfcfc" textLength="810" lengthAdjust="spacing" xml:space="preserve">Goal set: You are the test participant described in run.md in your current directory. Read</text>
+<text x="14" y="43" fill="#fcfcfc" textLength="837" lengthAdjust="spacing" xml:space="preserve">     run.md completely and follow it exactly: you play a non-technical employee of a regional</text>
+<text x="14" y="61" fill="#fcfcfc" textLength="882" lengthAdjust="spacing" xml:space="preserve">     government office, you work only in the browser at http://localhost:5174, you do not look for</text>
+<text x="14" y="79" fill="#fcfcfc" textLength="828" lengthAdjust="spacing" xml:space="preserve">     source code, documentation or the API, and the only file you may change is run.md. Work</text>
+<text x="14" y="97" fill="#fcfcfc" textLength="891" lengthAdjust="spacing" xml:space="preserve">     through the 15 scenarios one iteration at a time, easiest first, and write each iteration into</text>
+<text x="14" y="115" fill="#fcfcfc" textLength="873" lengthAdjust="spacing" xml:space="preserve">     run.md (log block and scoreboard row) before you start the next one. Use your iterations for</text>
+<text x="14" y="133" fill="#fcfcfc" textLength="873" lengthAdjust="spacing" xml:space="preserve">     more than a first pass: go back to scenarios you doubt, or that you now know a better way to</text>
+<text x="14" y="151" fill="#fcfcfc" textLength="891" lengthAdjust="spacing" xml:space="preserve">     do, as run.md describes. You are finished only when your final message contains the scoreboard</text>
+<text x="14" y="169" fill="#fcfcfc" textLength="864" lengthAdjust="spacing" xml:space="preserve">     table, copied from a fresh Read of run.md, in which every scenario is Done, or is Partial /</text>
+<text x="14" y="187" fill="#fcfcfc" textLength="891" lengthAdjust="spacing" xml:space="preserve">     Gave up with "Iterations used" of at least 2, and the Final report section of run.md is filled</text>
+<text x="14" y="205" fill="#fcfcfc" textLength="846" lengthAdjust="spacing" xml:space="preserve">     in. Do not stop before that; if it is not reached, stop after 120 turns and say where you</text>
+<text x="14" y="223" fill="#fcfcfc" textLength="117" lengthAdjust="spacing" xml:space="preserve">     stopped.</text>
+<text x="14" y="259" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="23" y="259" fill="#fcfcfc" textLength="684" lengthAdjust="spacing" xml:space="preserve"> Goal acknowledged. I'm starting by reading run.md in the current directory.</text>
+<text x="32" y="295" fill="#999999" textLength="45" lengthAdjust="spacing" xml:space="preserve">Read </text>
+<text x="77" y="295" fill="#999999" font-weight="bold" textLength="9" lengthAdjust="spacing" xml:space="preserve">2</text>
+<text x="86" y="295" fill="#999999" textLength="54" lengthAdjust="spacing" xml:space="preserve"> files</text>
+<text x="14" y="331" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="23" y="331" fill="#fcfcfc" textLength="621" lengthAdjust="spacing" xml:space="preserve"> I've read run.md. Next I'll load the browser tools and open the app.</text>
+<text x="32" y="367" fill="#999999" textLength="162" lengthAdjust="spacing" xml:space="preserve">Called playwright </text>
+<text x="194" y="367" fill="#999999" font-weight="bold" textLength="9" lengthAdjust="spacing" xml:space="preserve">2</text>
+<text x="203" y="367" fill="#999999" textLength="54" lengthAdjust="spacing" xml:space="preserve"> times</text>
+<text x="14" y="403" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="23" y="403" fill="#fcfcfc" textLength="855" lengthAdjust="spacing" xml:space="preserve"> The start screen is open. For E1 I'll pick the list with the official address data, "Providers</text>
+<text x="14" y="421" fill="#fcfcfc" textLength="162" lengthAdjust="spacing" xml:space="preserve">  (general data)".</text>
+<text x="32" y="457" fill="#999999" textLength="162" lengthAdjust="spacing" xml:space="preserve">Called playwright </text>
+<text x="194" y="457" fill="#999999" font-weight="bold" textLength="9" lengthAdjust="spacing" xml:space="preserve">2</text>
+<text x="203" y="457" fill="#999999" textLength="54" lengthAdjust="spacing" xml:space="preserve"> times</text>
+<text x="14" y="493" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="23" y="493" fill="#fcfcfc" textLength="675" lengthAdjust="spacing" xml:space="preserve"> I'll tick "Name" and "Located in", which should be the name and the place.</text>
+<text x="32" y="529" fill="#999999" textLength="162" lengthAdjust="spacing" xml:space="preserve">Called playwright </text>
+<text x="194" y="529" fill="#999999" font-weight="bold" textLength="9" lengthAdjust="spacing" xml:space="preserve">4</text>
+<text x="203" y="529" fill="#999999" textLength="63" lengthAdjust="spacing" xml:space="preserve"> times </text>
+<text x="338" y="529" fill="#ffffff" textLength="252" lengthAdjust="spacing" xml:space="preserve"> 1 new message (ctrl+End) ↓ </text>
+<text x="707" y="547" fill="#949bd0" textLength="180" lengthAdjust="spacing" xml:space="preserve">◎ /goal active (27s)</text>
+<text x="14" y="565" fill="#888888" textLength="891" lengthAdjust="spacing" xml:space="preserve">───────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="14" y="583" fill="#999999" textLength="9" lengthAdjust="spacing" xml:space="preserve">❯</text>
+<text x="14" y="601" fill="#888888" textLength="891" lengthAdjust="spacing" xml:space="preserve">───────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="32" y="619" fill="#ffc107" textLength="135" lengthAdjust="spacing" xml:space="preserve">⏵⏵ auto mode on</text>
+<text x="167" y="619" fill="#999999" textLength="360" lengthAdjust="spacing" xml:space="preserve"> (shift+tab to cycle) · esc to interrupt</text>
+</g>
+</svg>

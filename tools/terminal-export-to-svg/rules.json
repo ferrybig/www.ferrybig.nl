@@ -1,0 +1,33 @@
+{
+	"replacements": [
+		{ "match": "/home/fernando/", "replace": "~/" },
+		{ "match": "Aanbieders (algemene gegevens)", "replace": "Providers (general data)" },
+		{ "match": "Alle aanbieders met hun plaats", "replace": "All providers with their city" },
+		{ "match": "Contactpersonen met e-mail", "replace": "Contacts with e-mail" },
+		{ "match": "Nieuwsberichten, nieuwste eerst", "replace": "News items, newest first" },
+		{ "match": "Aanbieders met stoplicht Hoog", "replace": "Providers with traffic light High" },
+		{ "match": "Vestigingen in Enschede", "replace": "Branches in Enschede" },
+		{ "match": "Aantal contracten per aanbieder", "replace": "Number of contracts per provider" },
+		{ "match": "Contracten die in 2024 begonnen zijn", "replace": "Contracts that started in 2024" },
+		{ "match": "Contractmanager per aanbieder", "replace": "Contract manager per provider" },
+		{ "match": "Aantal vestigingen per aanbieder, ook nul", "replace": "Number of branches per provider, including zero" },
+		{ "match": "Aanbieders met clientstops, meeste bovenaan", "replace": "Providers with client stops, most at the top" },
+		{ "match": "Aanbieders zonder enig contract", "replace": "Providers without any contract" },
+		{ "match": "Aanbieders met veel lopende contracten", "replace": "Providers with many running contracts" },
+		{ "match": "Aantal contracten per productcategorie", "replace": "Number of contracts per product category" },
+		{ "match": "Mijn eigen privénotities", "replace": "My own private notes" },
+		{ "match": "Hoeveel aanbieders lazen elk nieuwsbericht", "replace": "How many providers read each news item" },
+		{ "regex": true, "match": "\"Aanbieders$", "replace": "\"Providers" },
+		{ "regex": true, "match": "^(\\s*)\\(algemene gegevens\\)", "replace": "$1(general data)" },
+		{ "match": "\"Naam\"", "replace": "\"Name\"" },
+		{ "match": "\"Gevestigd te\"", "replace": "\"Located in\"" }
+	],
+	"forbidden": [
+		"/home/",
+		"fernando",
+		"ferrybig",
+		"\\baanbieders?\\b",
+		"\\bvestiging",
+		"\\bcontractmanager\\b"
+	]
+}
