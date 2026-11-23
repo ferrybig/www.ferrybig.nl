@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="919" height="636" viewBox="0 0 919 636" role="img" aria-label="Terminal screenshot goal-continuing">
+<svg xmlns="http://www.w3.org/2000/svg" width="459.5" height="318" viewBox="0 0 919 636" role="img" aria-label="Terminal screenshot goal-continuing">
 <title>Terminal screenshot goal-continuing</title>
 <rect width="919" height="636" rx="6" fill="#232627"/>
 <rect x="59" y="390" width="45" height="18" fill="#3d0100"/>
@@ -20,7 +20,7 @@
 <rect x="698" y="408" width="18" height="18" fill="#022800"/>
 <rect x="716" y="408" width="18" height="18" fill="#044700"/>
 <rect x="734" y="408" width="99" height="18" fill="#022800"/>
-<g font-family="'DejaVu Sans Mono', 'Menlo', 'Consolas', monospace" font-size="15" white-space="pre">
+<g font-family="monospace" font-size="15" white-space="pre">
 <text x="32" y="25" fill="#999999" textLength="153" lengthAdjust="spacing" xml:space="preserve">Called playwright</text>
 <text x="14" y="61" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
 <text x="23" y="61" fill="#fcfcfc" textLength="783" lengthAdjust="spacing" xml:space="preserve"> The editor count is 38 rows, which fits: only providers with no contract in the user's</text>

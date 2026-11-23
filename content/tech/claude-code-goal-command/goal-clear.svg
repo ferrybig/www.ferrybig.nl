@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="919" height="636" viewBox="0 0 919 636" role="img" aria-label="Terminal screenshot goal-clear">
+<svg xmlns="http://www.w3.org/2000/svg" width="459.5" height="318" viewBox="0 0 919 636" role="img" aria-label="Terminal screenshot goal-clear">
 <title>Terminal screenshot goal-clear</title>
 <rect width="919" height="636" rx="6" fill="#232627"/>
 <rect x="14" y="300" width="9" height="18" fill="#373737"/>
 <rect x="23" y="300" width="9" height="18" fill="#373737"/>
 <rect x="32" y="300" width="99" height="18" fill="#373737"/>
 <rect x="131" y="300" width="9" height="18" fill="#373737"/>
-<g font-family="'DejaVu Sans Mono', 'Menlo', 'Consolas', monospace" font-size="15" white-space="pre">
+<g font-family="monospace" font-size="15" white-space="pre">
 <text x="14" y="25" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
 <text x="23" y="25" fill="#fcfcfc" textLength="837" lengthAdjust="spacing" xml:space="preserve"> I've already said this several times, and nothing has changed: the file is still there and I</text>
 <text x="14" y="43" fill="#fcfcfc" textLength="243" lengthAdjust="spacing" xml:space="preserve">  can't delete it. Running </text>

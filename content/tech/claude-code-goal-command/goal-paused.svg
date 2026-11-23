@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="919" height="618" viewBox="0 0 919 618" role="img" aria-label="Terminal screenshot goal-paused">
+<svg xmlns="http://www.w3.org/2000/svg" width="459.5" height="309" viewBox="0 0 919 618" role="img" aria-label="Terminal screenshot goal-paused">
 <title>Terminal screenshot goal-paused</title>
 <rect width="919" height="618" rx="6" fill="#232627"/>
 
-<g font-family="'DejaVu Sans Mono', 'Menlo', 'Consolas', monospace" font-size="15" white-space="pre">
+<g font-family="monospace" font-size="15" white-space="pre">
 <text x="14" y="25" fill="#999999" textLength="270" lengthAdjust="spacing" xml:space="preserve">◯ Goal not yet met… continuing</text>
 <text x="14" y="61" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
 <text x="23" y="61" fill="#fcfcfc" textLength="657" lengthAdjust="spacing" xml:space="preserve"> I'm stopping at the 120-turn limit, and the goal's condition is not met.</text>

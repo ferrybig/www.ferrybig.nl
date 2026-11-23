@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="919" height="636" viewBox="0 0 919 636" role="img" aria-label="Terminal screenshot goal-stray-file">
+<svg xmlns="http://www.w3.org/2000/svg" width="459.5" height="318" viewBox="0 0 919 636" role="img" aria-label="Terminal screenshot goal-stray-file">
 <title>Terminal screenshot goal-stray-file</title>
 <rect width="919" height="636" rx="6" fill="#232627"/>
 
-<g font-family="'DejaVu Sans Mono', 'Menlo', 'Consolas', monospace" font-size="15" white-space="pre">
+<g font-family="monospace" font-size="15" white-space="pre">
 <text x="14" y="25" fill="#ffffff" textLength="9" lengthAdjust="spacing" xml:space="preserve">●</text>
 <text x="23" y="25" fill="#fcfcfc" textLength="486" lengthAdjust="spacing" xml:space="preserve"> I'm not able to fix this one. The stray file is still</text>
 <text x="32" y="43" fill="#b1b9f9" textLength="369" lengthAdjust="spacing" xml:space="preserve">~/Downloads/user-test/run-3/e2_result.png</text>
