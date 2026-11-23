@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 632" role="img" aria-labelledby="svg-title">
+  <title id="svg-title">The logical order of a select query: from and joins run first, select expressions run last</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <rect x="8" y="8" width="544" height="616" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="48" y="38" font-size="15" font-weight="600" fill="#334155">Logical order of a select query</text>
+
+    <rect x="48" y="56" width="464" height="56" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="76" cy="84" r="13" fill="#e2e8f0"/>
+    <text x="76" y="89" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">1</text>
+    <text x="102" y="80" font-size="15.5" font-weight="600" fill="#0f172a">FROM and JOINs</text>
+    <text x="102" y="99" font-size="12.5" fill="#475569">collect rows from the tables and match them</text>
+    <line x1="280" y1="115" x2="280" y2="135" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="48" y="138" width="464" height="56" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="76" cy="166" r="13" fill="#e2e8f0"/>
+    <text x="76" y="171" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">2</text>
+    <text x="102" y="162" font-size="15.5" font-weight="600" fill="#0f172a">WHERE and ON</text>
+    <text x="102" y="181" font-size="12.5" fill="#475569">drop rows that don't pass the filters</text>
+    <line x1="280" y1="197" x2="280" y2="217" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="48" y="220" width="464" height="56" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="76" cy="248" r="13" fill="#e2e8f0"/>
+    <text x="76" y="253" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">3</text>
+    <text x="102" y="244" font-size="15.5" font-weight="600" fill="#0f172a">GROUP BY</text>
+    <text x="102" y="263" font-size="12.5" fill="#475569">collapse rows into one row per group</text>
+    <line x1="280" y1="279" x2="280" y2="299" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="48" y="302" width="464" height="56" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="76" cy="330" r="13" fill="#e2e8f0"/>
+    <text x="76" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">4</text>
+    <text x="102" y="326" font-size="15.5" font-weight="600" fill="#0f172a">HAVING</text>
+    <text x="102" y="345" font-size="12.5" fill="#475569">drop groups that don't pass</text>
+    <line x1="280" y1="361" x2="280" y2="381" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="48" y="384" width="464" height="56" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="76" cy="412" r="13" fill="#e2e8f0"/>
+    <text x="76" y="417" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">5</text>
+    <text x="102" y="408" font-size="15.5" font-weight="600" fill="#0f172a">ORDER BY</text>
+    <text x="102" y="427" font-size="12.5" fill="#475569">sort the surviving rows</text>
+    <line x1="280" y1="443" x2="280" y2="463" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="48" y="466" width="464" height="56" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="76" cy="494" r="13" fill="#e2e8f0"/>
+    <text x="76" y="499" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">6</text>
+    <text x="102" y="490" font-size="15.5" font-weight="600" fill="#0f172a">OFFSET and LIMIT</text>
+    <text x="102" y="509" font-size="12.5" fill="#475569">skip rows, then emit a few</text>
+    <line x1="280" y1="525" x2="280" y2="545" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="48" y="548" width="464" height="56" rx="10" fill="#0f766e" fill-opacity="0.08" stroke="#0f766e"/>
+    <circle cx="76" cy="576" r="13" fill="#ccfbf1"/>
+    <text x="76" y="581" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">7</text>
+    <text x="102" y="572" font-size="15.5" font-weight="600" fill="#0f172a">SELECT</text>
+    <text x="102" y="591" font-size="12.5" fill="#475569">compute the output expressions</text>
+    <text x="492" y="581" text-anchor="end" font-size="12" font-weight="600" fill="#0f766e">runs last</text>
+  </g>
+</svg>
